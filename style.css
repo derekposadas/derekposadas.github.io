@@ -1025,6 +1025,7 @@ footer {
   transition: gap 0.2s ease;
 }
 .proj-link:hover { gap: 14px; }
+.proj-links { display: flex; flex-wrap: wrap; gap: 12px 28px; }
 .proj-link i { font-size: 12px; }
 
 @media (max-width: 768px) {
